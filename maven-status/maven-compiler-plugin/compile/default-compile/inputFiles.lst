@@ -1,0 +1,10 @@
+/home/eba/Desktop/Ebisa-Daba- Lab2-EAD/src/main/java/com/ebisa/product_service/ProductServiceApplication.java
+/home/eba/Desktop/Ebisa-Daba- Lab2-EAD/src/main/java/com/ebisa/product_service/dto/ProductRequest.java
+/home/eba/Desktop/Ebisa-Daba- Lab2-EAD/src/main/java/com/ebisa/product_service/dto/ProductResponse.java
+/home/eba/Desktop/Ebisa-Daba- Lab2-EAD/src/main/java/com/ebisa/product_service/exception/GlobalExceptionHanddler.java
+/home/eba/Desktop/Ebisa-Daba- Lab2-EAD/src/main/java/com/ebisa/product_service/exception/ResourceNotFoundException.java
+/home/eba/Desktop/Ebisa-Daba- Lab2-EAD/src/main/java/com/ebisa/product_service/model/Product.java
+/home/eba/Desktop/Ebisa-Daba- Lab2-EAD/src/main/java/com/ebisa/product_service/repository/ProductRepository.java
+/home/eba/Desktop/Ebisa-Daba- Lab2-EAD/src/main/java/com/ebisa/product_service/service/ProductService.java
+/home/eba/Desktop/Ebisa-Daba- Lab2-EAD/src/main/java/controller/HealthController.java
+/home/eba/Desktop/Ebisa-Daba- Lab2-EAD/src/main/java/controller/ProductController.java
